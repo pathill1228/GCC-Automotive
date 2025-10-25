@@ -1,0 +1,56 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    position: sticky;
+    top: 0;
+}
+
+.navSection {
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+}
+
+.navButtons:hover {
+    cursor: pointer;
+}
+
+.navButtonsImg {
+    display: none;
+}
+
+.navButtonsText {
+    display: block;
+}
+
+.logo {
+    width: 70px;
+}
+
+@media (max-width: 600px) {
+    .navButtonsText {
+        display: none;
+    }
+
+    .navButtonsImg {
+        display: block;
+    }
+
+    .navSection {
+        width: 100px;
+        gap: 0.25rem;
+    }
+
+    .nav {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .logo {
+        width: 40px;
+    }
+}
